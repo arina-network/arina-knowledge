@@ -1,7 +1,7 @@
-# Why do we need a Language?
+# Why do we need Language?
 _Author [Slava Zemlianskyi](https://www.linkedin.com/in/zemlianskyi/), published 2026-11-21 in [Arina Knowledge](https://github.com/arina-network/arina-knowledge)_
 
-_Do cats actually talk? And what about apes?
+_Do cats actually talk? And what about apes?_
 
 When Hunter, my cat, and I wake up, we usually head to the kitchen.
 He jumps onto the table, I sit down and pet him while Hunter finishes his last dream.
