@@ -25,7 +25,7 @@ When hunting, Hunter relies on his knowledge of the world.
 He knows how to move through bushes without making noise, what birds and rodents look and sound like, and how to position himself and jump to catch them.
 He also spends a considerable amount of time figuring out what is where and how best to approach his prey.
 
-But why spend so much time doing this? Why not simply jump immediately?
+But why spend so much time preparing? Why not simply jump immediately?
 
 That is because observation and preparation, although they also consume time and energy, are necessary for a successful hunt.
 A jump is an energy-intensive action.
@@ -40,7 +40,7 @@ From the mouse's perspective, the situation is quite different.
 Inside its burrow, a mouse is relatively safe.
 But there is no food there. 
 If it never leaves, it will eventually die of hunger. So it has no choice but to venture into the dangerous outside world and search for food.
-Yet every movement can produce a sound that a predator might hear, leading to the mouse being caught and eaten.
+Yet every movement can make a sound that a predator might hear, leading to the mouse being caught and eaten.
 
 The mouse must therefore continuously analyze its surroundings.
 It needs to understand where food might be found, whether it can reach the food safely, and whether there is an immediate threat from a predator.
@@ -59,7 +59,7 @@ Those that do not are more likely to become prey for a wild cat.
 Imagine an experiment: what would happen if a mouse lost both its sight and hearing?
 Would it still be able to survive?
 
-If we placed such a mouse in a laboratory with a safe environment, where food and water were always available in predictable locations, it would most likely survive.
+If we placed such a mouse in a safe laboratory with a safe environment, where food and water were always available in predictable places, it would most likely survive.
 It could move around, find food and water, and retreat to its burrow.
 The task would be relatively simple because the environment is controlled and predictable.
 
@@ -68,7 +68,7 @@ The mouse would not be able to see obstacles, identify the best routes, or detec
 Nevertheless, in many cases, it could still find its way to food, water, and a safe hiding place.
 
 But predators change everything.
-A mouse that cannot see or hear approaching predators becomes easy prey, its chances of survival drop dramatically.
+A mouse that cannot see or hear approaching predators becomes easy prey. Its chances of survival drop dramatically.
 Consequently, a population of such mice would quickly disappear in an environment with predators, simply because they would be eaten.
 
 Even simple organisms, such as bacteria, use light or chemical signals to sense their surroundings and choose actions that help them obtain nutrients or avoid danger.
@@ -76,7 +76,8 @@ If deprived of the ability to sense the external environment, some organisms mig
 But in most natural environments, they would quickly perish.
 It is this ability to perceive and interpret the surrounding world that allows organisms to maintain their safety, find food, and avoid being eaten.
 
-In an imaginary world, every action performed by a living organism lead to obtaining food. In the real world, however, most actions that are not based on knowledge result in energy loss or, in some cases, death.
+In an imaginary world, every action a living organism takes leads to food.
+In the real world, however, most actions that are not based on knowledge result in energy loss or, in some cases, death.
 
 ## What does a Mouse know about itself?
 
