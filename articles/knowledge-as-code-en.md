@@ -1,6 +1,8 @@
 # Knowledge as Code
 _Author [Slava Zemlianskyi](https://www.linkedin.com/in/zemlianskyi/), published 2026-09-30 in [Arina Knowledge](https://github.com/arina-network/arina-knowledge)_
 
+![Hunter and Knowledge as Code](/articles/images/hunter-knowledge-as-code.png)
+
 Knowledge is the foundation of civilization. Throughout history, humanity has devised countless ways to record and disseminate knowledge - from cave paintings to data centers and websites on the Internet.
 
 But what is the best way to store and propagate knowledge?

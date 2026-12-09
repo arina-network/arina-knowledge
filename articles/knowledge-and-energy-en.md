@@ -1,6 +1,8 @@
 # Knowledge and Energy
 _Author [Slava Zemlianskyi](https://www.linkedin.com/in/zemlianskyi/), published 2026-11-13 in [Arina Knowledge](https://github.com/arina-network/arina-knowledge)_
 
+![Hunter is hunting a mouse](/articles/images/hunter-hunting-a-mouse.png)
+
 ## a Cat and Food
 
 My cat, Hunter, loves hunting. 

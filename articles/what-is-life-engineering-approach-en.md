@@ -1,6 +1,7 @@
 # What Is Life? An Engineering Approach
 _Author [Slava Zemlianskyi](https://www.linkedin.com/in/zemlianskyi/), published 2026-10-12 in [Arina Knowledge](https://github.com/arina-network/arina-knowledge)_
 
+![Hunter and Ducks](/articles/images/hunter-what-is-life.png)
 
 Philosophers have debated what life is since the days of Ancient Greece.
 There are many definitions of life, used by different people in different contexts.

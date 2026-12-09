@@ -5,6 +5,8 @@ _Created by [Arina Network](https://arina.network/)_
 
 We already treat infrastructure as code, drawings as code, quality as code. Why not treat knowledge in the same way?
 
+![Arina - Knowledge as Code](/design/arina-knowledge-as-code.png)
+
 We must describe:
 
 - **Spaces**: everything happens somewhere.  
