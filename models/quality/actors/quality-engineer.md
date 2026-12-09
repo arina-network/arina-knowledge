@@ -1,4 +1,4 @@
 # actor Quality Engineer
 
 ## description
-Designs, tests, analyzes, and improves quality processes so products, systems, or services consistently meet quality standards and customer expectations.
+Designs Test Cases, checks the quality of product, and systems, or services by executing Tests, records and analyzes Test Results, and identifies quality issues to support continuous quality improvement.

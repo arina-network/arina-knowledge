@@ -7,7 +7,6 @@ A person, group, or system that makes decisions and takes actions.
 - [logic.Actor](/models/logic/entities/actor.md)
 
 ## containers:
-- [Model](/models/logic/entities/model.md)
 - [Actor](/models/projects/entities/actor.md)
 
 ## parts:

@@ -4,17 +4,13 @@
 Significant event, checkpoint, or turning point that marks important progress or the completion of a key stage. 
 
 ## containers:
-- [Milestone](/models/projects/entities/milestone.md)
-
-## parts:
-- [Milestone](/models/projects/entities/milestone.md)
+- [Project](/models/projects/entities/project.md)
 
 ## attributes:
+- [Milestone State](/models/projects/entities/milestone-state.md)
 - Name, text, required
 - Description, text
 - Tags, list of [Tag](/models/projects/entities/tag.md)
-- is Open, boolean, required
 - Started, datetime
 - Finished, datetime
-- Owner, [Actor](/models/projects/entities/actor.md), required
 - Manager, [Actor](/models/projects/entities/actor.md)

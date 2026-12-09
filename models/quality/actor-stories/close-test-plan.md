@@ -1,5 +1,5 @@
 # actor story Close Test Plan
 
-**As** a [Qualty Manager](/models/quality/actors/quality-manager.md)  
+**As** a [Quality Manager](/models/quality/actors/quality-manager.md)  
 **I want** to close a [Test Plan](/models/quality/entities/test-plan.md)  
-**So** no changes can be made in this Test Run  
+**So** I can finalize the planned testing activities and preserve the results of all associated Test Runs for quality review.

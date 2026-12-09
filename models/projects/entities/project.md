@@ -8,13 +8,16 @@ Set of tasks that must be completed within a defined timeline to accomplish a sp
 
 ## parts:
 - [Project](/models/projects/entities/project.md)
-- [Task](/models/projects/entities/task.md)
+- [Issue](/models/projects/entities/issue.md)
+- [Product](/models/projects/entities/product.md)
+- [Milestone](/models/projects/entities/milestone.md)
+- [Deployment](/models/projects/entities/deployment.md)
 
 ## attributes:
+- [Project State](/models/projects/entities/project-state.md)
 - Name, text, required
 - Description, text
 - Tags, list of [Tag](/models/projects/entities/tag.md)
-- is Open, boolean, required
 - Started, datetime
 - Finished, datetime
 - Owner, [Actor](/models/projects/entities/actor.md), required

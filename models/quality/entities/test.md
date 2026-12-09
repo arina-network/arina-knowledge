@@ -10,9 +10,9 @@ Execution of a Test Case.
 - [Test Result](/models/quality/entities/test-result.md)
 
 ## attributes:
-- [Test Case](/models/quality/entities/test-case.md), required
 - [State](/models/quality/categories/state.md)
 - [Result](/models/quality/categories/result.md)
+- [Test Case](/models/quality/entities/test-case.md), required
 - Description, text
 - Assigned To, [Actor](/models/projects/entities/actor.md)
 - Started, datetime
