@@ -1,4 +1,4 @@
-# entity Test 
+# entity Test Plan
 
 ## description
 A specific session where a selected group of Test Cases is executed.
@@ -8,9 +8,10 @@ A specific session where a selected group of Test Cases is executed.
 
 ## attributes:
 - Name, text, required
-- Description, text
 - [Milestone](/models/projects/entities/milestone.md)
-- is Open, boolean, required
+- [State](/models/quality/categories/state.md)
+- [Result](/models/quality/categories/result.md)
+- Description, text
+- Manager, [Actor](/models/projects/entities/actor.md)
 - Started, datetime
 - Finished, datetime
-- Manager, [Actor](/models/projects/entities/actor.md)

@@ -8,8 +8,10 @@ A specific session where a selected group of Test Cases is executed.
 
 ## attributes:
 - Name, text, required
+- [State](/models/quality/categories/state.md)
+- [Result](/models/quality/categories/result.md)
 - Test Cases, list of [Test Case](/models/quality/entities/test-case.md)
+- Description, text
 - Assigned To, [Actor](/models/projects/entities/actor.md)
-- is Open, boolean, required
 - Started, datetime
 - Finished, datetime

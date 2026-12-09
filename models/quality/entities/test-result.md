@@ -7,7 +7,7 @@ Outcome of executing a Test Case.
 - [Test](/models/quality/entities/test.md)
 
 ## attributes:
-- [Test Step](/models/quality/entities/test-step.md)
-- [Result](/models/quality/categories/result.md)
+- [Test Step](/models/quality/entities/test-step.md), required
+- [Result](/models/quality/categories/result.md), required
+- Submitted by, [Actor](/models/projects/entities/actor.md), required
 - Description, text
-- Submitted by, [Actor](/models/projects/entities/actor.md)

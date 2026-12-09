@@ -1,4 +1,4 @@
-# entity Test Case
+# entity Test Step
 
 ## description
 Single, specific action performed in sequence during a Test Case.

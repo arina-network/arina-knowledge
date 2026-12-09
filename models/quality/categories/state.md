@@ -1,6 +1,8 @@
 # category State
 
 ## categories:
-- Draft
-- Review
-- Approved
+- Created
+- Planned
+- in Progress
+- Completed
+- Postponed

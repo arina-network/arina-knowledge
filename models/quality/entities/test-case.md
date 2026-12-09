@@ -14,10 +14,8 @@ Check whether a specific feature or behavior of a system works as intended.
 
 ## attributes:
 - Name, text, required
-- [State](/models/quality/categories/state.md), required
 - [Priority](/models/quality/categories/priority.md)
 - Description, text
 - Preconditions, text
 - is Automated, boolean
 - Estimate, text
-- Managed by, [Actor](/models/projects/entities/actor.md)

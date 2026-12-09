@@ -1,4 +1,4 @@
-# entity Test Run
+# entity Test
 
 ## description
 Execution of a Test Case.
@@ -10,10 +10,10 @@ Execution of a Test Case.
 - [Test Result](/models/quality/entities/test-result.md)
 
 ## attributes:
-- [Test Case](/models/quality/entities/test-case.md)
+- [Test Case](/models/quality/entities/test-case.md), required
+- [State](/models/quality/categories/state.md)
 - [Result](/models/quality/categories/result.md)
 - Description, text
-- is Open, boolean, required
+- Assigned To, [Actor](/models/projects/entities/actor.md)
 - Started, datetime
 - Finished, datetime
-- Assigned To, [Actor](/models/projects/entities/actor.md)
