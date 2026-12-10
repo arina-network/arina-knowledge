@@ -13,5 +13,6 @@ A specific session where a selected group of Test Cases is executed.
 - Description, text
 - Test Cases, list of [Test Case](/models/quality/entities/test-case.md)
 - Assigned To, [Actor](/models/projects/entities/actor.md)
+- Planned, datetime 
 - Started, datetime
 - Finished, datetime

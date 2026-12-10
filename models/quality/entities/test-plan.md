@@ -16,5 +16,6 @@ A specific session where a selected group of Test Cases is executed.
 - Description, text
 - [Deployment](/models/projects/entities/deployment.md)
 - Manager, [Actor](/models/projects/entities/actor.md)
+- Planned, datetime 
 - Started, datetime
 - Finished, datetime

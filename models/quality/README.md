@@ -40,17 +40,19 @@ Configure and managing testing activities for software projects.
 - Modify Test Case
 - Destroy Test Case
 
-### Manage Test Plans
-- Create Test Plan
-- Create Test Run
+### Manage Test Plans & Test Runs
+- [Create Test Plan](/models/quality/processes/create-test-plan.md)
+- [Modify Test Plan](/models/quality/processes/modify-test-run.md)
 - [Copy Test Plan](/models/quality/processes/copy-test-plan.md)
-- Copy Test Run
+- [Create Test Run](/models/quality/processes/create-test-run.md)
+- [Modify Test Run](/models/quality/processes/modify-test-run.md)
+- [Copy Test Run](/models/quality/processes/copy-test-run.md)
 
 ### Run Test Plans
-- [Open Test Plan](/models/quality/processes/open-test-plan.md)
-- [Open Test Run](/models/quality/processes/open-test-run.md)
+- [Start Test Plan](/models/quality/processes/start-test-plan.md)
+- [Start Test Run](/models/quality/processes/start-test-run.md)
 - [Start Test](/models/quality/processes/start-test.md)
 - [Submit Test Result](/models/quality/processes/submit-test-result.md)
 - [Finish Test](/models/quality/processes/finish-test.md)
-- [Close Test Run](/models/quality/processes/close-test-run.md)
-- [Close Test Plan](/models/quality/processes/close-test-plan.md)
+- [Finish Test Run](/models/quality/processes/finish-test-run.md)
+- [Finish Test Plan](/models/quality/processes/finish-test-plan.md)

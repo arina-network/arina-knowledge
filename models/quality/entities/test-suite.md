@@ -14,4 +14,5 @@ Logical collection of related Test Cases grouped together to verify a specific t
 - Name, text, required
 - Description, text
 - [Project](/models/projects/entities/project.md)
-- Manager, [Actor](/models/projects/entities/actor.md)
+- [Product](/models/projects/entities/product.md)
+- Manager, [Actor](/models/projects/entities/actor.md), required
