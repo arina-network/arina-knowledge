@@ -1,7 +1,7 @@
 # knowledge Arina 
 _Created by [Arina Network](https://arina.network/)_
 
-## [Knowledge as Code](/articles/knowledge-as-code-en.md)
+## Knowledge Engineering
 
 We already treat infrastructure as code, drawings as code, quality as code. Why not treat knowledge in the same way?
 
@@ -25,26 +25,27 @@ Using a Git repository as a knowledge base may sound unconventional at first, bu
 - **Collaboration**, authors are visible.
 - **Review processes**, discussions happen in pull requests.
 
-## [Articles](/articles)
+Find more details in [Knowledge as Code](/articles/knowledge-as-code-en.md) article.
 
-### Knowledge Engineering
-- [Knowledge as Code](/articles/knowledge-as-code-en.md)
+## Articles
+
+### Intelligence
 - [What Is Life? An Engineering Approach](/articles/what-is-life-engineering-approach-en.md)
 - [Information vs Data vs Knowledge](/articles/information-data-knowledge-en.md)
 - [Knowledge and Energy](/articles/knowledge-and-energy-en.md)
+- [Why do we need a Language?](/articles/why-do-we-need-a-language-en.md)
 
-### Semantic Models
+### Natural Language
 - [Evolution of Nouns: from Structures to Multi-Layered Reality](/articles/evolution-of-nouns-en.md)
 - [Evolution of Verbs: from Signals to Hierarchical Processes](/articles/evolution-of-verbs-en.md)
 - [Adjectives and Adverbs: Evolution of Categorization](/articles/evolution-of-categorization-en.md)
 
-## [Guides](/guides)
-
+## Guides
 - [Text Formatting Guide](/guides/knowledge-text-formatting-guide.md)
 - [Structures Guide](/guides/knowledge-structures-guide.md)
 - [Processes Guide](/guides/knowledge-processes-guide.md)
 
-## [Models](/models)
+## Models
 
 ### Software Engineering
 - [Business Logic](/models/logic)
@@ -58,7 +59,6 @@ Using a Git repository as a knowledge base may sound unconventional at first, bu
 ### Communication
 - [World](/models/world)
 - [Text](/models/text)
-
 
 ## Tools
 - [Git Guide](https://github.com/git-guides) - git, version control system
