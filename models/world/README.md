@@ -1,7 +1,7 @@
 # model Core
 
 ## Logical Data Structure
-![World - Logical Data Structure](/models/world/diagrams/core-lds.svg)
+![World - Logical Data Structure](/models/world/diagrams/world-lds.svg)
 
 ### Entities
 - [Space](/models/world/entities/space.md) - place where something exists and happens 

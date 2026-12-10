@@ -10,3 +10,4 @@ Physical or virtual world that contains structures.
 - Name, text 
 - Description, text
 - is Virtual, boolean
+- [Time](/models/world/processes/time.md)

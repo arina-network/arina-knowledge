@@ -2,7 +2,7 @@
 ## implements:
 - [Space](/models/world/entities/space.md)
 ## containers:
-- [Space](/models/world/entities/space.md)
+- [World](/models/world/entities/world.md)
 - [Process](/models/world/entities/process.md)
 ## parts:
 - [Input](/models/world/entities/input.md)
