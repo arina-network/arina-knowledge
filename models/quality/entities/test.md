@@ -13,7 +13,9 @@ Execution of a Test Case.
 - [State](/models/quality/categories/state.md)
 - [Result](/models/quality/categories/result.md)
 - [Test Case](/models/quality/entities/test-case.md), required
-- Description, text
-- Assigned To, [Actor](/models/projects/entities/actor.md)
+- Managed by, [Actor](/models/projects/entities/actor.md)
 - Started, datetime
 - Finished, datetime
+- Actual Result, text
+- Submitted by, [Actor](/models/projects/entities/actor.md), required
+- Tags, list of [Tag](/models/quality/entities/tag.md)

@@ -7,6 +7,11 @@ Single, specific action performed in sequence during a Test Case.
 - [Test Case](/models/quality/entities/test-case.md)
 
 ## attributes:
-- Step No, integer, required
-- Description, text
+- Order No, integer, required
+- Code, text
+- Name, text
+- Description, text, required
 - Expected Result, text 
+- Estimate, text
+- is Shared, boolean
+- Tags, list of [Tag](/models/quality/entities/tag.md)

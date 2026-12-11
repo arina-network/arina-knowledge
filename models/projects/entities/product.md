@@ -11,4 +11,4 @@ Solution designed to solve specific problems and deliver ongoing business value.
 - Description, text
 - Tags, list of [Tag](/models/projects/entities/tag.md)
 - Owner, [Actor](/models/projects/entities/actor.md), required
-- Manager, [Actor](/models/projects/entities/actor.md)
+- Managed by, [Actor](/models/projects/entities/actor.md)
