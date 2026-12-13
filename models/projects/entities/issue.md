@@ -6,6 +6,7 @@
 
 ## Parts:
 - [Issue](/models/projects/entities/issue.md)
+- [Work](/models/projects/entities/work.md)
 
 ## Attributes:
 - [Issue Type](/models/projects/categories/issue-type/), required
