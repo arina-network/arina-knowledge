@@ -25,6 +25,7 @@ Planning, organizing, and guiding work of team.
 - [Actor Type](/models/projects/entities/actor-type.md)
 - [Project](/models/projects/entities/project.md)
 - [Issue](/models/projects/entities/issue.md)
+- [Issue Comment](/models/projects/entities/issue-comment.md)
 - [Work](/models/projects/entities/work.md)
 - [Product](/models/projects/entities/product.md)
 - [Milestone](/models/projects/entities/milestone.md)

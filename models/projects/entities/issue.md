@@ -6,6 +6,7 @@
 
 ## Parts:
 - [Issue](/models/projects/entities/issue.md)
+- [Issue Comment](/models/projects/entities/issue-comment.md)
 - [Work](/models/projects/entities/work.md)
 
 ## Attributes:

@@ -20,4 +20,5 @@ Installing, configuring, and activating a software build in a target environment
 - is Completed, boolean, required
 - Started, datetime
 - Finished, datetime
+- Rollback, [Deployments](/models/projects/entities/deployment.md)
 - Hotfixes, list of [Deployments](/models/projects/entities/deployment.md)

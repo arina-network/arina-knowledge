@@ -13,3 +13,5 @@ Type of Issue.
 - [Infrastructure](/models/projects/categories/issue-type/infrastructure.md)
 - [Performance](/models/projects/categories/issue-type/performance.md)
 - [Security](/models/projects/categories/issue-type/security.md)
+- [Technical Debt](/models/projects/categories/issue-type/technical-debt.md)
+- [Guide](/models/projects/categories/issue-type/guide.md)
