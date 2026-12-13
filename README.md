@@ -52,6 +52,7 @@ Using a Git repository as a knowledge base may sound unconventional at first, bu
     - [Database](/models/db)
     - [API - Application Programming Interface](/models/api)
     - [UI - User Interface](/models/ui)
+- [Quality](/models/quality)
 - [Infrastructure](/models/infrastructure)
 - [Project Management](/models/projects)
  
