@@ -1,7 +1,7 @@
 # category `Deployment Type`
 
 ## description
-Type of Deployment.
+Categorizes a deployment by urgency and purpose to apply the right approvals and checks.
 
 ## categories:
 - [Regular](/models/projects/categories/deployment-type/regular.md)
