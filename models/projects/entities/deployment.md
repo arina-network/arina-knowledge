@@ -11,6 +11,7 @@ Installing, configuring, and activating a software build in a target environment
 - [Deployment State](/models/projects/categories/deployment-state/), required
 - [Product](/models/projects/entities/product.md), required
 - [Milestone](/models/projects/entities/milestone.md)
+- [git.Branch](/models/git/entities/branch.md)
 - Name, text, required
 - Description, text
 - Issues, list of [Issue](/models/projects/entities/issue.md)

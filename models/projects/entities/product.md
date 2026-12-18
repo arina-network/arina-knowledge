@@ -14,5 +14,4 @@ Solution designed to solve specific problems and deliver ongoing business value.
 - is Active, boolean, required
 - Launched, datetime
 - Retired, datetime
-- Owner, [Actor](/models/projects/entities/actor.md), required
 - Managed by, [Actor](/models/projects/entities/actor.md)

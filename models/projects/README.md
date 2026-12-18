@@ -8,6 +8,8 @@ Planning, organizing, and guiding work of team.
 
 ## Logical Data Structure
 
+![Projects - Logical Data Structure](/models/projects/diagrams/projects-lds.svg)
+
 ### categories:
 - [Priority](/models/projects/categories/priority/)
 - [Project State](/models/projects/categories/project-state/)
@@ -23,6 +25,8 @@ Planning, organizing, and guiding work of team.
 
 - [Actor](/models/projects/entities/actor.md)
 - [Actor Type](/models/projects/entities/actor-type.md)
+- [Actor Access](/models/projects/entities/actor-access.md)
+- [Role](/models/projects/entities/role.md)
 - [Project](/models/projects/entities/project.md)
 - [Issue](/models/projects/entities/issue.md)
 - [Issue Comment](/models/projects/entities/issue-comment.md)
@@ -30,8 +34,15 @@ Planning, organizing, and guiding work of team.
 - [Product](/models/projects/entities/product.md)
 - [Milestone](/models/projects/entities/milestone.md)
 - [Deployment](/models/projects/entities/deployment.md)
+- [Tag](/models/projects/entities/tag.md)
 
 ## Business Process Model
+
+### Manage Actors
+- create Actor
+- modify Actor
+- grant Actor Access
+- revoke Actor Access
 
 ### Manage Projects
 - create Project
