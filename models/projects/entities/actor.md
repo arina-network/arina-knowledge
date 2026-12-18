@@ -11,6 +11,7 @@ A person, group, or system that makes decisions and takes actions.
 
 ## parts:
 - [Actor](/models/projects/entities/actor.md)
+- [Actor Access](/models/projects/entities/actor-access.md)
 
 ## attributes:
 - [Actor Type](/models/projectsrojects/actor-type.md)

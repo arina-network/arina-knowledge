@@ -3,7 +3,7 @@
 - [Execute](/models/world/processes/execute.md)
 
 ## description
-Execute of a process in a world.
+Execution of a process in a world.
 
 ## inputs:
 - [Process](/models/logic/entities/process.md), required
