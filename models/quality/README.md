@@ -1,7 +1,7 @@
 # model Quality
 
 ## description
-Configuring and managing testing activities for software development projects.
+Configuring and managing testing activities for software projects.
 
 ## Actors
 - [Quality Engineer](/models/quality/actors/quality-engineer.md) 
