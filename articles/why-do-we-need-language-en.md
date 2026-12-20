@@ -1,6 +1,8 @@
 # Why do we need Language?
 _Author [Slava Zemlianskyi](https://www.linkedin.com/in/zemlianskyi/), published 2026-11-21 in [Arina Knowledge](https://github.com/arina-network/arina-knowledge)_
 
+![Hunter approaches a puzzled beagle in the park as two disgruntled crows watch from a branch.](/articles/images/hunter-and-real-dog-and-crows.png)
+
 _Do cats actually talk? And what about apes?_
 
 When Hunter, my cat, and I wake up, we usually head to the kitchen.
