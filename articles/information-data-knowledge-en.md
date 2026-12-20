@@ -1,6 +1,8 @@
 # Information vs Data vs Knowledge
 _Author [Slava Zemlianskyi](https://www.linkedin.com/in/zemlianskyi/), published 2026-10-25 in [Arina Knowledge](https://github.com/arina-network/arina-knowledge)_
 
+![Hunter and Holographic Dog](/articles/images/hunter-and-holographic-dog.png)
+
 ## a Cat and a Dog
 
 A few years ago, we bought our first projector.
