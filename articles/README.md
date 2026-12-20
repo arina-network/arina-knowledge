@@ -16,7 +16,7 @@ Rather than treating communication as abstract information exchange, this approa
 - [What Is Life? An Engineering Approach](/articles/what-is-life-engineering-approach-en.md)
 - [Information vs Data vs Knowledge](/articles/information-data-knowledge-en.md)
 - [Knowledge and Energy](/articles/knowledge-and-energy-en.md)
-- [Why do we need a Language?](/articles/why-do-we-need-a-language-en.md)
+- [Why do we need Language?](/articles/why-do-we-need-language-en.md)
 
 ### Natural Language
 - [Evolution of Nouns: from Structures to Multi-Layered Reality](/articles/evolution-of-nouns-en.md)
