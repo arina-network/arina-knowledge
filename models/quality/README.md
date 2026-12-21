@@ -1,8 +1,7 @@
 # model Quality
 
 ## description
-Configure and managing testing activities for software projects.
-
+Configuring and managing testing activities for software projects.
 
 ## Actors
 - [Quality Engineer](/models/quality/actors/quality-engineer.md) 
@@ -10,7 +9,6 @@ Configure and managing testing activities for software projects.
 
 ## Logical Data Structure
 ![Quality - Logical Data Structure](/models/quality/diagrams/quality-lds.svg)
-
 
 ### Categories
 - [Priority](/models/quality/categories/priority.md)

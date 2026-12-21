@@ -7,8 +7,11 @@ Solution designed to solve specific problems and deliver ongoing business value.
 - [Project](/models/projects/entities/project.md)
 
 ## attributes:
+- [Product State](/models/projects/categories/product-state/)
 - Name, text, required
 - Description, text
 - Tags, list of [Tag](/models/projects/entities/tag.md)
-- Owner, [Actor](/models/projects/entities/actor.md), required
+- is Active, boolean, required
+- Launched, datetime
+- Retired, datetime
 - Managed by, [Actor](/models/projects/entities/actor.md)
