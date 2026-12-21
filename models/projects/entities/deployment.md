@@ -1,7 +1,7 @@
 # entity Deployment
 
 ## description
-Installing, configuring, and activating a software build in a target environment.
+A specific event or record of deploying a software build to a target environment.
 
 ## containers:
 - [Project](/models/projects/entities/project.md)

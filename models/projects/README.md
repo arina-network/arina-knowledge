@@ -10,7 +10,7 @@ Planning, organizing, and guiding work of team.
 
 ![Projects - Logical Data Structure](/models/projects/diagrams/projects-lds.svg)
 
-### categories:
+### Categories
 - [Priority](/models/projects/categories/priority/)
 - [Project State](/models/projects/categories/project-state/)
 - [Issue Type](/models/projects/categories/issue-type/)
@@ -21,8 +21,7 @@ Planning, organizing, and guiding work of team.
 - [Deployment Type](/models/projects/categories/deployment-type/)
 - [Deployment State](/models/projects/categories/deployment-state/)
 
-### entities:
-
+### Entities
 - [Actor](/models/projects/entities/actor.md)
 - [Actor Type](/models/projects/entities/actor-type.md)
 - [Actor Access](/models/projects/entities/actor-access.md)
