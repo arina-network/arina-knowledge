@@ -1,7 +1,7 @@
 # category `Product State`
 
 ## description
-State of Deployment.
+State of Product.
 
 ## categories:
 - [Created](/models/projects/categories/product-state/created.md)
