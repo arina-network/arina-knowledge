@@ -17,5 +17,5 @@ A person, group, or system that makes decisions and takes actions.
 - [Actor Type](/models/projectsrojects/actor-type.md)
 - Name, text
 - Description, text
-- Tags, list of [Tag](/models/projects/entities/tag.md)
+- Tags, list of [Tag](/models/logic/entities/tag.md)
 - is Active, boolean

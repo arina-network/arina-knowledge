@@ -1,6 +1,8 @@
 # entity Attribute
+
 ## containers:
 - [Entity](/models/logic/entities/entity.md)
+
 ## attributes:
 - Name, text
 - Description, text

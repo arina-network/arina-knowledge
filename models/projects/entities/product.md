@@ -10,7 +10,7 @@ Solution designed to solve specific problems and deliver ongoing business value.
 - [Product State](/models/projects/categories/product-state/)
 - Name, text, required
 - Description, text
-- Tags, list of [Tag](/models/projects/entities/tag.md)
+- Tags, list of [Tag](/models/logic/entities/tag.md)
 - is Active, boolean, required
 - Launched, datetime
 - Retired, datetime

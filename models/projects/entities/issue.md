@@ -13,10 +13,12 @@
 - [Issue Type](/models/projects/categories/issue-type/), required
 - [Issue State](/models/projects/categories/issue-state/), required
 - [Priority](/models/projects/categories/priority/)
+- [Milestone](/models/projects/entities/milestone.md)
+- [Product](/models/projects/entities/product.md)
 - Name, text, required
 - Description, text
-- Tags, list of [Tag](/models/projects/entities/tag.md)
+- Tags, list of [Tag](/models/logic/entities/tag.md)
 - is Closed, boolean, required
 - Started, datetime
 - Finished, datetime
-- Contributors, list of [Actor](/models/projects/entities/actor.md)
+- Assignees, list of [Actor](/models/projects/entities/actor.md)
