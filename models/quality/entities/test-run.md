@@ -3,6 +3,9 @@
 ## description
 A specific session where a selected group of Test Cases is executed.
 
+## containers:
+- [Test Plan](/models/quality/entities/test-plan.md)
+
 ## parts:
 - [Test](/models/quality/entities/test.md)
 
