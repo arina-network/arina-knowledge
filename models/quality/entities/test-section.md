@@ -9,6 +9,7 @@ Subfolder or subdivision inside a Test Suite used to group closely related Test 
 
 ## parts:
 - [Test Section](/models/quality/entities/test-section.md)
+- [Test Case](/models/quality/entities/test-case.md)
 
 ## attributes:
 - Order No, integer, required

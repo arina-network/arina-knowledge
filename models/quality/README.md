@@ -40,7 +40,7 @@ Configuring and managing testing activities for software projects.
 
 ### Manage Test Plans & Test Runs
 - [Create Test Plan](/models/quality/processes/create-test-plan.md)
-- [Modify Test Plan](/models/quality/processes/modify-test-run.md)
+- [Modify Test Plan](/models/quality/processes/modify-test-plan.md)
 - [Copy Test Plan](/models/quality/processes/copy-test-plan.md)
 - [Create Test Run](/models/quality/processes/create-test-run.md)
 - [Modify Test Run](/models/quality/processes/modify-test-run.md)

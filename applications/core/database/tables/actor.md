@@ -8,7 +8,7 @@ Storage for Actor entities.
 - Key, uuid, index
 - Name, varchar, max length is 200, not null
 - Description, varchar, max length is 2000
-- Email, varchar, max length is 100, not null
+- Email, varchar, max length is 100
 - isActive, boolean
 - CreatedTime, datetime, not null
 - CreatedByActorId, bigint, foreign key is [Actor](/applications/core/database/tables/actor.md), not null

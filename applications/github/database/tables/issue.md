@@ -8,8 +8,8 @@ Storage for GitHub Issue.
 - IssueTypeId, bigint, foreign key is [IssueType](/applications/github/database/tables/issue-type.md)
 - IssueStateId, bigint, foreign key is [IssueState](/applications/github/database/tables/issue-state.md)
 - RepositoryId, bigint, foreign key is [Repository](/applications/github/database/tables/repository.md), not null
-- GitHubId, bigint, identity, primary key
-- GitHubNumber, int, identity, primary key
+- GitHubId, bigint, unique, not null
+- GitHubNumber, int, not null
 - GitHubUrl, varchar, max length is 1000
 - GitHubIssueType, varchar, max length is 100
 - GitHubIssueState, varchar, max length is 100
