@@ -5,11 +5,13 @@
 
 ### Model 
 - [Model](/models/logic/entities/model.md) 
+- [Actor Story](/models/logic/entities/actor-story.md) 
 - [Actor](/models/logic/entities/actor.md) 
 - [Entity](/models/logic/entities/entity.md)
 - [Process](/models/logic/entities/process.md)
 - [Category](/models/logic/entities/category.md)
 - [Constant](/models/logic/entities/constant.md)
+- [Tag](/models/logic/entities/tag.md)
 
 ### Actor
 - [Actor](/models/logic/entities/actor.md) 

@@ -1,4 +1,4 @@
 # category `Regular`
 
 ## description
-Routine release or infrastructure calendar.
+Scheduled maintenance performed to preserve the reliability, performance, and operational condition of infrastructure resources.

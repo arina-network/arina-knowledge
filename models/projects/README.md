@@ -18,8 +18,6 @@ Planning, organizing, and guiding work of team.
 - [Work Type](/models/projects/categories/work-type/)
 - [Product State](/models/projects/categories/product-state/)
 - [Milestone State](/models/projects/categories/milestone-state/)
-- [Deployment Type](/models/projects/categories/deployment-type/)
-- [Deployment State](/models/projects/categories/deployment-state/)
 
 ### Entities
 - [Actor](/models/projects/entities/actor.md)
@@ -32,8 +30,6 @@ Planning, organizing, and guiding work of team.
 - [Work](/models/projects/entities/work.md)
 - [Product](/models/projects/entities/product.md)
 - [Milestone](/models/projects/entities/milestone.md)
-- [Deployment](/models/projects/entities/deployment.md)
-- [Tag](/models/projects/entities/tag.md)
 
 ## Business Process Model
 
@@ -53,9 +49,3 @@ Planning, organizing, and guiding work of team.
 - modify Product
 - create Milestone
 - modify Milestone
-
-### Manage Deployments
-- create Deployment
-- modify Deployment
-- start Deployment
-- finish Deployment

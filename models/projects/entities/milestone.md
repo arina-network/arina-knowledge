@@ -10,7 +10,7 @@ Significant event, checkpoint, or turning point that marks important progress or
 - [Milestone State](/models/projects/categories/milestone-state/)
 - Name, text, required
 - Description, text
-- Tags, list of [Tag](/models/projects/entities/tag.md)
+- Tags, list of [Tag](/models/logic/entities/tag.md)
 - is Closed, boolean, required
 - Started, datetime
 - Finished, datetime

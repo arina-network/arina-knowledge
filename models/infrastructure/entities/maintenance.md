@@ -1,18 +1,19 @@
-# entity Maintenance
+# entity `Maintenance`
 
 ## description
-Represents an instance of performing scheduled or unscheduled upkeep, updates, or repairs on a target environment.
+A scheduled or unscheduled activity performed to update, repair, or restore the infrastructure of a target environment.
 
 ## attributes:
 - [Maintenance Type](/models/infrastructure/categories/maintenance-type/), required
 - [Maintenance State](/models/infrastructure/categories/maintenance-state/), required
 - [Environment](/models/infrastructure/entities/environment.md), required
+- Maintenance Issue, [projects.Issue](/models/projects/entities/issue.md)
 - Name, text, required
 - Description, text
-- Issues, list of [Issue](/models/projects/entities/issue.md)
-- Tags, list of [Tag](/models/projects/entities/tag.md)
+- Tags, list of [logic.Tag](/models/logic/entities/tag.md)
+- Issues, list of [projects.Issue](/models/projects/entities/issue.md)
 - Planned, datetime 
-- Managed by, [Infrastructure Engineer](/models/infrastructure/actors/infrastructure-engineer.md)
+- Managed by, [Actor](/models/projects/entities/actor.md), required
 - is Completed, boolean, required
 - Started, datetime
 - Finished, datetime

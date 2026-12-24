@@ -1,7 +1,7 @@
 # category `Development`
 
 ## description
-Writing code, debugging, and initial integration.
+An environment used for software development, debugging, and initial integration.
 
 ## code
 DEV
