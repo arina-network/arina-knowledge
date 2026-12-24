@@ -1,4 +1,4 @@
-# entity Maintenance
+# entity `Maintenance`
 
 ## description
 Represents an instance of performing scheduled or unscheduled upkeep, updates, or repairs on a target environment.

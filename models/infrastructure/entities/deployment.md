@@ -1,4 +1,4 @@
-# entity Deployment
+# entity `Deployment`
 
 ## description
 A specific event or record of deploying a software build to a target environment.

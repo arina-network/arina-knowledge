@@ -13,6 +13,8 @@ Encompasses the foundational hardware, cloud services, networking, storage, and 
 ### Categories
 - [Cloud Type](/models/infrastructure/categories/cloud-type/)
 - [Environment Type](/models/infrastructure/categories/environment-type/)
+- [Database Type](/models/infrastructure/categories/database-type/)
+- [Workload Type](/models/infrastructure/categories/workload-type/)
 - [Deployment Type](/models/infrastructure/categories/deployment-type/)
 - [Deployment State](/models/infrastructure/categories/deployment-state/)
 - [Maintenance Type](/models/infrastructure/categories/maintenance-type/)
@@ -27,17 +29,24 @@ Encompasses the foundational hardware, cloud services, networking, storage, and 
 - [Cluster](/models/infrastructure/entities/cluster.md)
 - [Node Pool](/models/infrastructure/entities/node-pool.md)
 - [Node](/models/infrastructure/entities/node.md)
+- [Workload](/models/infrastructure/entities/workload.md)
+- [Storage](/models/infrastructure/entities/storage.md)
+- [Bucket](/models/infrastructure/entities/bucket.md)
 
 ## Business Process Model
 
-### Manage Deployments
+### Manage
 - create Deployment
 - modify Deployment
-- start Deployment
-- finish Deployment
-
-### Manage Maintenances
+- cancel Deployment
+- postpone Deployment
 - create Maintenance
 - modify Maintenance
+- cancel Maintenance
+- postpone Maintenance
+
+### Execute
+- start Deployment
+- finish Deployment
 - start Maintenance
 - finish Maintenance

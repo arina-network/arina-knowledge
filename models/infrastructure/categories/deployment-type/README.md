@@ -4,8 +4,8 @@
 Categorizes a deployment by urgency and purpose to apply the right approvals and checks.
 
 ## categories:
-- [Regular](/models/projects/categories/deployment-type/regular.md)
-- [Rollback](/models/projects/categories/deployment-type/rollback.md)
-- [Hotfix](/models/projects/categories/deployment-type/hotfix.md)
-- [Emergency](/models/projects/categories/deployment-type/emergency.md)
-- [Patch](/models/projects/categories/deployment-type/patch.md)
+- [Regular](/models/infrastructure/categories/deployment-type/regular.md)
+- [Rollback](/models/infrastructure/categories/deployment-type/rollback.md)
+- [Hotfix](/models/infrastructure/categories/deployment-type/hotfix.md)
+- [Emergency](/models/infrastructure/categories/deployment-type/emergency.md)
+- [Patch](/models/infrastructure/categories/deployment-type/patch.md)

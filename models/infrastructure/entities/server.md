@@ -1,4 +1,4 @@
-# entity Server
+# entity `Server`
 
 ## Attributes
 - Name, text

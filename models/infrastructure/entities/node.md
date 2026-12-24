@@ -1,4 +1,4 @@
-# entity Node
+# entity `Node`
 
 ## containers:
 - [Node Pool](/models/infrastructure/entities/node-pool.md)

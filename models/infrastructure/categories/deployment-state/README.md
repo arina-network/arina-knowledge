@@ -4,7 +4,8 @@
 State of Deployment.
 
 ## categories:
-- [Created](/models/projects/categories/deployment-state/created.md)
-- [Planned](/models/projects/categories/deployment-state/planned.md)
-- [Started](/models/projects/categories/deployment-state/started.md)
-- [Finished](/models/projects/categories/deployment-state/finished.md)
+- [Created](/models/infrastructure/categories/deployment-state/created.md)
+- [Planned](/models/infrastructure/categories/deployment-state/planned.md)
+- [Started](/models/infrastructure/categories/deployment-state/started.md)
+- [Finished](/models/infrastructure/categories/deployment-state/finished.md)
+- [Cancelled](/models/infrastructure/categories/deployment-state/cancelled.md)

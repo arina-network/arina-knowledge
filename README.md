@@ -48,7 +48,7 @@ Find more details in [Knowledge as Code](/articles/knowledge-as-code-en.md) arti
 ## Models
 
 ### Software Engineering
-- [Business Logic](/models/logic)
+- [Logic](/models/logic)
 - [Architecture](/models/architecture)
     - [Database](/models/db)
     - [API - Application Programming Interface](/models/api)
