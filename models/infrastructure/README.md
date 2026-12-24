@@ -4,7 +4,7 @@
 Encompasses the foundational hardware, cloud services, networking, storage, and runtime environments required to deploy, run, and scale applications reliably.
 
 ## Actors
-- [Infrastructure Engineer](/models/infrastructure/actors/Infrastructure-engineer.md)
+- [Infrastructure Engineer](/models/infrastructure/actors/infrastructure-engineer.md)
 
 ## Logical Data Structure
 
@@ -26,6 +26,7 @@ Encompasses the foundational hardware, cloud services, networking, storage, and 
 - [Deployment](/models/infrastructure/entities/deployment.md)
 - [Maintenance](/models/infrastructure/entities/maintenance.md)
 - [Database](/models/infrastructure/entities/database.md)
+- [Server](/models/infrastructure/entities/server.md)
 - [Cluster](/models/infrastructure/entities/cluster.md)
 - [Node Pool](/models/infrastructure/entities/node-pool.md)
 - [Node](/models/infrastructure/entities/node.md)

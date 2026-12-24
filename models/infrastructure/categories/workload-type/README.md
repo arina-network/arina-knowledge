@@ -1,7 +1,7 @@
 # category `Workload Type`
 
 ## description
-Type of workload.
+Defines the execution behavior and lifecycle of a workload within a cluster.
 
 ## categories:
 - [Deployment](/models/infrastructure/categories/workload-type/deployment.md)

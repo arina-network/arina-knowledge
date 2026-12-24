@@ -1,7 +1,7 @@
 # category `Google Cloud Platform`
 
 ## description
-Google’s suite of cloud services, built on the same global fiber network and infrastructure that powers Google Search and YouTube. 
+Google's cloud computing platform providing infrastructure, application hosting, and data processing services.
 
 ## code
 GCP

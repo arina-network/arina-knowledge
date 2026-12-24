@@ -1,7 +1,7 @@
 # category `Production`
 
 ## description
-Serving real traffic and end users.
+An operational environment where software serves its intended users and processes real business data.
 
 ## code
 PROD

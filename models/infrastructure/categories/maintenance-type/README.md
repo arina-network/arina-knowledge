@@ -1,7 +1,7 @@
 # category Maintenance Type
 
 ## description
-Classifies the nature, urgency, and planning status of maintenance performed on a target environment.
+Classifies maintenance by its purpose, urgency, and planning requirements.
 
 ## categories:
 - [Regular](/models/infrastructure/categories/maintenance-type/regular.md)

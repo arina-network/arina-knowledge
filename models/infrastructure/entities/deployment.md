@@ -1,7 +1,7 @@
 # entity `Deployment`
 
 ## description
-A specific event or record of deploying a software build to a target environment.
+An event of delivering a specific version of a software product to a target environment.
 
 ## containers:
 - [Project](/models/projects/entities/project.md)
@@ -17,10 +17,10 @@ A specific event or record of deploying a software build to a target environment
 - Description, text
 - Tags, list of [logic.Tag](/models/logic/entities/tag.md)
 - Issues, list of [projects.Issue](/models/projects/entities/issue.md)
-- Planned, datetime 
-- Managed by, [Infrastructure Engineer](/models/infrastructure/actors/infrastructure-engineer.md)
+- Planned, datetime
+- Managed by, [Actor](/models/projects/entities/actor.md), required
 - is Completed, boolean, required
 - Started, datetime
 - Finished, datetime
-- Rollback, [Deployments](/models/projects/entities/deployment.md)
-- Hotfixes, list of [Deployments](/models/projects/entities/deployment.md)
+- Rollback, [Deployments](/models/infrastructure/entities/deployment.md)
+- Hotfixes, list of [Deployments](/models/infrastructure/entities/deployment.md)

@@ -1,7 +1,7 @@
 # category `Staging`
 
 ## description
-Final QA, UAT, and verifying production readiness.
+An environment that reproduces production conditions for final testing and release verification.
 
 ## code
 STAGE

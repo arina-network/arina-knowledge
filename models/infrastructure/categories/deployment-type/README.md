@@ -1,7 +1,7 @@
 # category `Deployment Type`
 
 ## description
-Categorizes a deployment by urgency and purpose to apply the right approvals and checks.
+Classifies a deployment by its purpose, urgency, and release strategy.
 
 ## categories:
 - [Regular](/models/infrastructure/categories/deployment-type/regular.md)

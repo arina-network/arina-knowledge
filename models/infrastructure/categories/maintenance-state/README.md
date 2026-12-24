@@ -1,7 +1,7 @@
 # category `Maintenance State`
 
 ## description
-State of Maintenance.
+Identifies the current stage of a maintenance activity throughout its lifecycle.
 
 ## categories:
 - [Created](/models/infrastructure/categories/maintenance-state/created.md)

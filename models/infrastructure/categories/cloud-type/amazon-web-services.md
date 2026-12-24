@@ -1,7 +1,7 @@
 # category `Amazon Web Services`
 
 ## description
-The world’s largest cloud computing platform, offering over 240 on-demand services ranging from raw compute and storage to serverless tools and AI models.
+Amazon's cloud computing platform providing on-demand computing, storage, networking, and managed services.
 
 ## code
 AWS

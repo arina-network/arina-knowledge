@@ -1,4 +1,4 @@
 # category `GitHub Pages`
 
 ## description
-A free static site hosting service built directly into GitHub that publishes HTML, CSS, and JavaScript files straight from a code repository.
+A hosting service provided by GitHub for publishing static websites directly from repositories.

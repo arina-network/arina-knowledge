@@ -1,4 +1,4 @@
 # category `Rollback`
 
 ## description
-Reverts the environment to a previous stable version after a failed deployment.
+A deployment that restores a previously stable version of a software product.

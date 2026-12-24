@@ -1,7 +1,7 @@
 # category `Deployment State`
 
 ## description
-State of Deployment.
+Identifies the current stage of a deployment throughout its lifecycle.
 
 ## categories:
 - [Created](/models/infrastructure/categories/deployment-state/created.md)

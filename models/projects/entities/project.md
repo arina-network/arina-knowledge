@@ -11,7 +11,6 @@ Set of tasks that must be completed within a defined timeline to accomplish a sp
 - [Issue](/models/projects/entities/issue.md)
 - [Product](/models/projects/entities/product.md)
 - [Milestone](/models/projects/entities/milestone.md)
-- [Deployment](/models/projects/entities/deployment.md)
 
 ## attributes:
 - [Project State](/models/projects/categories/project-state/)

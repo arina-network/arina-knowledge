@@ -1,7 +1,7 @@
 # category `Database Type`
 
 ## description
-Type of Database.
+A database engine used to store, organize, and retrieve data.
 
 ## categories:
 - [MariaDB](/models/infrastructure/categories/database-type/mariadb.md)

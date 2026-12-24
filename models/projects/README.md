@@ -49,9 +49,3 @@ Planning, organizing, and guiding work of team.
 - modify Product
 - create Milestone
 - modify Milestone
-
-### Manage Deployments
-- create Deployment
-- modify Deployment
-- start Deployment
-- finish Deployment

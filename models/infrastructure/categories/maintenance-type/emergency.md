@@ -1,5 +1,4 @@
 # category `Emergency`
 
 ## description
-Critical incident, outage, or zero-day exploit.
-
+Unscheduled maintenance performed to resolve a critical incident, outage, or zero-day exploit.

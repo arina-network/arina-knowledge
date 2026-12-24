@@ -1,7 +1,7 @@
 # category `Microsoft Azure`
 
 ## description
-Microsoft’s enterprise-focused cloud platform, engineered to integrate seamlessly with existing corporate software like Windows Server, Active Directory, and Microsoft 365. 
+Microsoft's cloud computing platform providing infrastructure, application hosting, and enterprise integration services.
 
 ## code
 Azure

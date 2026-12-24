@@ -1,5 +1,4 @@
 # category `Emergency`
 
 ## description
-An immediate release with expedited approvals to resolve a critical outage or security incident.
-
+An immediate deployment performed to resolve a critical incident, service disruption, or security threat.

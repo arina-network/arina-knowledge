@@ -1,4 +1,4 @@
 # category `Hotfix`
 
 ## description
-A fast, unscheduled update to fix a specific production bug.
+A fast, unscheduled deployment that corrects a specific production bug that happened after regular deployment.

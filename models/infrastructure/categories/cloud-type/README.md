@@ -1,7 +1,7 @@
 # category Cloud Type
 
 ## description
- Defines the underlying cloud infrastructure provider or hosting platform where an application, service, or website is deployed and run.
+Identifies the cloud infrastructure provider or hosting platform where an application, database, or storage is deployed and run.
 
 ## categories:
 - [Amazon Web Services](/models/infrastructure/categories/cloud-type/amazon-web-services.md)

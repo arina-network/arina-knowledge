@@ -1,7 +1,7 @@
 # category Environment Type
 
 ## description
-Defines the operational tier and intended lifecycle stage of a environment.
+Defines the operational tier and intended lifecycle stage of an environment.
 
 ## categories:
 - [Development](/models/infrastructure/categories/environment-type/development.md)

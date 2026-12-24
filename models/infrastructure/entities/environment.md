@@ -7,10 +7,11 @@ Represents a specific collection of infrastructure resources, configurations, an
 - [Database](/models/infrastructure/entities/database.md)
 - [Cluster](/models/infrastructure/entities/cluster.md)
 - [Storage](/models/infrastructure/entities/storage.md)
+- [Server](/models/infrastructure/entities/server.md)
 
 ## attributes:
 - [Environment Type](/models/infrastructure/categories/environment-type/), required
 - [Cloud](/models/infrastructure/entities/cloud.md)
 - Name, text, required
 - Description, text
-- Managed by, [Infrastructure Engineer](/models/infrastructure/actors/infrastructure-engineer.md)
+- Managed by, [Actor](/models/projects/entities/actor.md), required

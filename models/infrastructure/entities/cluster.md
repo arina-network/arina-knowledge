@@ -1,5 +1,8 @@
 # entity `Cluster`
 
+## description
+A group of computing nodes that work together to execute and manage workloads as a single system.
+
 ## containers:
 - [Environment](/models/infrastructure/entities/environment.md)
 
