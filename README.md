@@ -1,20 +1,19 @@
 # knowledge Arina 
 _Created by [Arina Network](https://arina.network/)_
 
-## Knowledge Engineering
+## Knowledge As Code
 
 We already treat infrastructure as code, drawings as code, quality as code. Why not treat knowledge in the same way?
 
-![Knowledge as Code](/design/diagrams/knowledge-as-code.svg)
-
 We must describe:
-
 - **Spaces**: everything happens somewhere.  
 - **Structures**: everything happens with something.  
 - **Processes**: describe what exactly happens.  
 - **Actors**: observe, make decisions and act.
 - **Time**: measures how things change.
 - **Energy**: estimate, what can happen. 
+
+![Knowledge as Code](/design/diagrams/knowledge-as-code.svg)
 
 Modern natural languages provide powerful, flexible ways to describe all these: spaces, structures, processes, and actors - including how they change over time, make decisions, and communicate. Semantic models are an open, technology-independent way to describe knowledge in a structured, human-friendly and machine-readable way. Because every concept and relationship is explicit, knowledge can be versioned, validated, searched, analyzed, and transformed into software systems.
 
@@ -39,6 +38,12 @@ Find more details in [Knowledge as Code](/articles/knowledge-as-code-en.md) arti
 - [Evolution of Nouns: from Structures to Multi-Layered Reality](/articles/evolution-of-nouns-en.md)
 - [Evolution of Verbs: from Signals to Hierarchical Processes](/articles/evolution-of-verbs-en.md)
 - [Adjectives and Adverbs: Evolution of Categorization](/articles/evolution-of-categorization-en.md)
+
+### Knowledge Engineering
+- [Knowledge as Code](/articles/knowledge-as-code-en.md)
+
+### Quality Engineering 
+- [Quality Engineering is the future of Software Testing](/articles/quality-engineering-en.md)
 
 ## Guides
 - [Text Formatting Guide](/guides/knowledge-text-formatting-guide.md)
